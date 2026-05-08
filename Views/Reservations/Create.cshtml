@@ -1,0 +1,34 @@
+﻿@model GestionDesEvenements.Models.Reservation
+
+@{
+    ViewData["Title"] = "Créer une réservation";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8 col-xl-7">
+        <div class="section-card">
+            <h1 class="page-title">Créer une réservation</h1>
+            <p class="page-subtitle">Choisissez un événement et indiquez le nombre de places.</p>
+            <form asp-action="Create" class="mt-4">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                <div class="mb-3">
+                    <label asp-for="EvenementId" class="form-label"></label>
+                    <select asp-for="EvenementId" class="form-select" asp-items="ViewBag.EvenementId"></select>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="NbPlaces" class="form-label"></label>
+                    <input asp-for="NbPlaces" class="form-control" />
+                    <span asp-validation-for="NbPlaces" class="text-danger small"></span>
+                </div>
+                <div class="d-flex gap-2 mt-4">
+                    <button type="submit" class="btn btn-primary">Réserver</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Retour</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

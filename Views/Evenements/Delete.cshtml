@@ -1,0 +1,32 @@
+﻿@model GestionDesEvenements.Models.Evenement
+
+@{
+    ViewData["Title"] = "Supprimer l’événement";
+}
+
+<div class="section-card">
+    <div class="alert alert-warning" role="alert">
+        Voulez-vous vraiment supprimer cet événement ? Cette action est définitive.
+    </div>
+
+    <dl class="row mb-0">
+        <dt class="col-sm-3 text-muted">Titre</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Titre)</dd>
+        <dt class="col-sm-3 text-muted">Catégorie</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Categorie)</dd>
+        <dt class="col-sm-3 text-muted">Description</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+        <dt class="col-sm-3 text-muted">Date</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Date)</dd>
+        <dt class="col-sm-3 text-muted">Lieu</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Localisation)</dd>
+        <dt class="col-sm-3 text-muted">Places disponibles</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.PlacesDisponible)</dd>
+    </dl>
+
+    <form asp-action="Delete" class="mt-4 d-flex gap-2">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Supprimer</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Annuler</a>
+    </form>
+</div>

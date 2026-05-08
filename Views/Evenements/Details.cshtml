@@ -1,0 +1,35 @@
+﻿@model GestionDesEvenements.Models.Evenement
+
+@{
+    ViewData["Title"] = "Détails de l’événement";
+}
+
+<div class="section-card">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-3 mb-3">
+        <div>
+            <h1 class="page-title mb-1">Détails de l’événement</h1>
+            <p class="page-subtitle mb-0">Résumé complet des informations enregistrées.</p>
+        </div>
+        <span class="badge bg-primary">Places : @Model.PlacesDisponible</span>
+    </div>
+
+    <dl class="row mb-0">
+        <dt class="col-sm-3 text-muted">Titre</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Titre)</dd>
+        <dt class="col-sm-3 text-muted">Catégorie</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Categorie)</dd>
+        <dt class="col-sm-3 text-muted">Description</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+        <dt class="col-sm-3 text-muted">Date</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Date)</dd>
+        <dt class="col-sm-3 text-muted">Lieu</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Localisation)</dd>
+        <dt class="col-sm-3 text-muted">Places disponibles</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.PlacesDisponible)</dd>
+    </dl>
+
+    <div class="d-flex gap-2 mt-4 action-links">
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-primary">Modifier</a>
+        <a asp-action="Index" class="btn btn-outline-secondary">Retour</a>
+    </div>
+</div>

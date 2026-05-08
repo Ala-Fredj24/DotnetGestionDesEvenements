@@ -1,0 +1,26 @@
+﻿@model GestionDesEvenements.Models.Reservation
+
+@{
+    ViewData["Title"] = "Supprimer la réservation";
+}
+
+<div class="section-card">
+    <div class="alert alert-warning" role="alert">
+        Voulez-vous vraiment supprimer cette réservation ?
+    </div>
+
+    <dl class="row mb-0">
+        <dt class="col-sm-3 text-muted">Événement</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Evenement.Id)</dd>
+        <dt class="col-sm-3 text-muted">Utilisateur</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.UserId)</dd>
+        <dt class="col-sm-3 text-muted">Nombre de places</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.NbPlaces)</dd>
+    </dl>
+
+    <form asp-action="Delete" class="mt-4 d-flex gap-2">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Supprimer</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Annuler</a>
+    </form>
+</div>

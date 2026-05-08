@@ -1,0 +1,20 @@
+﻿@model GestionDesEvenements.Models.Reservation
+
+@{
+    ViewData["Title"] = "Détails de la réservation";
+}
+
+<div class="section-card">
+    <h1 class="page-title">Détails de la réservation</h1>
+    <dl class="row mb-0">
+        <dt class="col-sm-3 text-muted">Événement</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Evenement.Id)</dd>
+        <dt class="col-sm-3 text-muted">Utilisateur</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.UserId)</dd>
+        <dt class="col-sm-3 text-muted">Nombre de places</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.NbPlaces)</dd>
+    </dl>
+    <div class="d-flex gap-2 mt-4 action-links">
+        <a asp-action="Index" class="btn btn-outline-secondary">Retour</a>
+    </div>
+</div>

@@ -1,0 +1,151 @@
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+:root {
+  --app-primary: #0f4c81;
+  --app-primary-dark: #0b3b64;
+  --app-surface: #ffffff;
+  --app-bg: #f5f7fb;
+  --app-border: #dbe3ee;
+  --app-text: #1f2937;
+  --app-muted: #6b7280;
+}
+
+body {
+  margin-bottom: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+.app-body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-navbar {
+  background: linear-gradient(90deg, var(--app-primary-dark), var(--app-primary));
+}
+
+.navbar-brand,
+.nav-link,
+.footer-link {
+  transition: opacity .2s ease;
+}
+
+.nav-link:hover,
+.footer-link:hover {
+  opacity: .85;
+}
+
+.app-footer {
+  background: #fff;
+  border-top: 1px solid var(--app-border);
+  color: var(--app-muted);
+  margin-top: auto;
+}
+
+.card {
+  border: 1px solid var(--app-border);
+  border-radius: 1rem;
+  box-shadow: 0 .25rem .75rem rgba(15, 23, 42, .05);
+}
+
+.page-title {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.page-subtitle {
+  color: var(--app-muted);
+}
+
+.btn {
+  border-radius: .75rem;
+  padding: .6rem 1rem;
+}
+
+.btn-primary {
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--app-primary-dark);
+  border-color: var(--app-primary-dark);
+}
+
+.table {
+  background: var(--app-surface);
+}
+
+.table thead th {
+  background: #eef4fb;
+  color: var(--app-text);
+  border-bottom: 0;
+}
+
+.form-control,
+.form-select {
+  border-radius: .75rem;
+  border-color: var(--app-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--app-primary);
+  box-shadow: 0 0 0 .2rem rgba(15, 76, 129, .15);
+}
+
+.text-muted {
+  color: var(--app-muted) !important;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: .45rem .75rem;
+}
+
+.alert {
+  border-radius: .9rem;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, rgba(15, 76, 129, .96), rgba(11, 59, 100, .92));
+  color: #fff;
+  border-radius: 1.25rem;
+  padding: 2rem;
+}
+
+.section-card {
+  background: var(--app-surface);
+  border-radius: 1rem;
+  border: 1px solid var(--app-border);
+  padding: 1.5rem;
+}
+
+.action-links a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.action-links a + a::before {
+  content: "|";
+  margin: 0 .5rem;
+  color: var(--app-muted);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--app-muted);
+}

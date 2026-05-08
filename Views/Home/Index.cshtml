@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Accueil";
+}
+
+<section class="hero-banner mb-4">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+            <h1 class="display-5 fw-bold mb-3">Bienvenue sur Gestion des événements</h1>
+            <p class="lead mb-4">Une application MVC simple pour découvrir, créer et réserver des événements culturels ou sportifs.</p>
+            <div class="d-flex flex-wrap gap-2">
+                <a asp-controller="Evenements" asp-action="Index" class="btn btn-light fw-semibold">Voir les événements</a>
+                <a asp-controller="Reservations" asp-action="Index" class="btn btn-outline-light fw-semibold">Mes réservations</a>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="section-card bg-white text-dark">
+                <h2 class="h5 fw-semibold">Objectifs du projet</h2>
+                <ul class="mb-0 ps-3">
+                    <li>Gérer des événements</li>
+                    <li>Réserver une place</li>
+                    <li>Préparer les rôles Utilisateur et Organisateur</li>
+                    <li>Construire une base pour les favoris, avis et dashboard</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-card">
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-4 h-100">
+                <h2 class="h5 fw-semibold">Créer</h2>
+                <p class="mb-0 text-muted">Les organisateurs pourront ajouter leurs événements facilement.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-4 h-100">
+                <h2 class="h5 fw-semibold">Réserver</h2>
+                <p class="mb-0 text-muted">Les utilisateurs pourront réserver et suivre leurs places.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-4 h-100">
+                <h2 class="h5 fw-semibold">Évoluer</h2>
+                <p class="mb-0 text-muted">Le projet pourra ensuite intégrer favoris, avis, scoring et dashboard.</p>
+            </div>
+        </div>
+    </div>
+</section>
